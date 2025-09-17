@@ -1,0 +1,63 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "E-Commerse", "E-Commerse\E-Commerse.csproj", "{1FD368F1-A558-429A-9B11-264369444B96}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{5E923014-6AAC-425F-A2C4-F4CE0DB42083}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{F3B4E1B2-B548-4300-9808-ED1B5A5A4F1D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Core\Domain\Domain.csproj", "{FEBD169A-0789-4DBB-969D-CE2E9656986B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Services", "Core\Services\Services.csproj", "{BDE948EC-05F4-4005-820D-43C4D3DFC6F6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServicesAbstraction", "ServicesAbstraction\ServicesAbstraction.csproj", "{9ADF3058-5C56-4235-8526-04FF859B57F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Presistence", "Infrastructure\Presistence\Presistence.csproj", "{664A6F0C-5033-4287-AF3E-845338946693}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Presentation", "Infrastructure\Presentation\Presentation.csproj", "{BA3FE2BB-AF81-46CF-B892-C92EA6F5E96C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shared", "Shared\Shared.csproj", "{B4B7F647-647A-43B1-B6EF-FDA0401997CF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1FD368F1-A558-429A-9B11-264369444B96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1FD368F1-A558-429A-9B11-264369444B96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1FD368F1-A558-429A-9B11-264369444B96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1FD368F1-A558-429A-9B11-264369444B96}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FEBD169A-0789-4DBB-969D-CE2E9656986B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEBD169A-0789-4DBB-969D-CE2E9656986B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEBD169A-0789-4DBB-969D-CE2E9656986B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEBD169A-0789-4DBB-969D-CE2E9656986B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BDE948EC-05F4-4005-820D-43C4D3DFC6F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDE948EC-05F4-4005-820D-43C4D3DFC6F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDE948EC-05F4-4005-820D-43C4D3DFC6F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDE948EC-05F4-4005-820D-43C4D3DFC6F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9ADF3058-5C56-4235-8526-04FF859B57F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9ADF3058-5C56-4235-8526-04FF859B57F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9ADF3058-5C56-4235-8526-04FF859B57F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9ADF3058-5C56-4235-8526-04FF859B57F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{664A6F0C-5033-4287-AF3E-845338946693}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{664A6F0C-5033-4287-AF3E-845338946693}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{664A6F0C-5033-4287-AF3E-845338946693}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{664A6F0C-5033-4287-AF3E-845338946693}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA3FE2BB-AF81-46CF-B892-C92EA6F5E96C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA3FE2BB-AF81-46CF-B892-C92EA6F5E96C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA3FE2BB-AF81-46CF-B892-C92EA6F5E96C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA3FE2BB-AF81-46CF-B892-C92EA6F5E96C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4B7F647-647A-43B1-B6EF-FDA0401997CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4B7F647-647A-43B1-B6EF-FDA0401997CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4B7F647-647A-43B1-B6EF-FDA0401997CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4B7F647-647A-43B1-B6EF-FDA0401997CF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FEBD169A-0789-4DBB-969D-CE2E9656986B} = {5E923014-6AAC-425F-A2C4-F4CE0DB42083}
+		{BDE948EC-05F4-4005-820D-43C4D3DFC6F6} = {5E923014-6AAC-425F-A2C4-F4CE0DB42083}
+		{9ADF3058-5C56-4235-8526-04FF859B57F8} = {5E923014-6AAC-425F-A2C4-F4CE0DB42083}
+		{664A6F0C-5033-4287-AF3E-845338946693} = {F3B4E1B2-B548-4300-9808-ED1B5A5A4F1D}
+		{BA3FE2BB-AF81-46CF-B892-C92EA6F5E96C} = {F3B4E1B2-B548-4300-9808-ED1B5A5A4F1D}
+	EndGlobalSection
+EndGlobal
